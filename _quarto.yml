@@ -84,6 +84,11 @@ format:
       x: 2.5cm
       y: 2.5cm
     keep-typ: false
+    include-in-header:
+      - text: |
+          #show figure.where(kind: "quarto-float-tbl"): set block(breakable: true)
+          #show table.cell: set par(justify: false)
+          #set table(align: left + top, inset: (x: 5pt, y: 4pt))
   docx:
     toc: true
     toc-depth: 2
